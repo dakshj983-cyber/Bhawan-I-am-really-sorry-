@@ -1,0 +1,82 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width,initial-scale=1.0">
+<title>For My Rasmalai ❤️</title>
+<style>
+*{box-sizing:border-box;margin:0;padding:0}
+body{min-height:100vh;background:linear-gradient(135deg,#120b16,#24101e,#120b16);color:#fff;font-family:Georgia,serif;overflow-x:hidden}
+.screen{min-height:100vh;display:flex;align-items:center;justify-content:center;padding:25px;text-align:center}
+.card{width:min(92vw,650px);padding:35px 25px;border:1px solid rgba(255,255,255,.16);border-radius:28px;background:rgba(255,255,255,.07);backdrop-filter:blur(12px);box-shadow:0 20px 60px rgba(0,0,0,.35)}
+h1{font-size:clamp(2rem,8vw,4rem);margin-bottom:15px}h2{font-size:clamp(1.5rem,6vw,2.5rem);margin-bottom:18px}
+p{font-family:Arial,sans-serif;line-height:1.75;color:#f5eaf0;font-size:1rem}
+.heart{font-size:4rem;animation:pulse 1.5s infinite}@keyframes pulse{50%{transform:scale(1.15)}}
+button{margin-top:25px;padding:14px 25px;border:0;border-radius:999px;background:#fff;color:#421b2e;font-weight:700;font-size:1rem;cursor:pointer;transition:.25s;box-shadow:0 8px 25px rgba(0,0,0,.25)}
+button:hover{transform:translateY(-2px) scale(1.03)}.hidden{display:none}.fade{animation:fade .8s ease}
+@keyframes fade{from{opacity:0;transform:translateY(18px)}to{opacity:1;transform:none}}
+.typing{min-height:110px}.reasons{display:grid;grid-template-columns:repeat(auto-fit,minmax(220px,1fr));gap:12px;margin-top:22px}
+.reason{padding:15px;border-radius:16px;background:rgba(255,255,255,.08);text-align:left;font-family:Arial,sans-serif;font-size:.94rem}
+.application{text-align:left;background:rgba(255,255,255,.08);padding:22px;border-radius:18px;font-family:Arial,sans-serif;line-height:1.75}
+.envelope{width:220px;height:145px;margin:25px auto;position:relative;cursor:pointer;background:#f4dce5;border-radius:8px;box-shadow:0 12px 30px rgba(0,0,0,.3)}
+.envelope:before{content:"";position:absolute;inset:0;border-left:110px solid transparent;border-right:110px solid transparent;border-top:80px solid #dfb8c8}
+.letter{position:absolute;left:18px;right:18px;bottom:10px;height:105px;background:white;color:#492032;padding:15px;border-radius:6px;transition:.7s;z-index:0;font:14px/1.5 Arial,sans-serif}
+.envelope.open .letter{transform:translateY(-85px)}small{display:block;margin-top:15px;color:#cdb8c2;font-family:Arial,sans-serif}
+</style>
+</head>
+<body>
+
+<section class="screen" id="s1"><div class="card fade">
+<div class="heart">❤️</div><h1>Rasmalai… 🥺</h1><p>Ek minute ke liye gussa side mein rakhogi?</p>
+<button onclick="next(1)">Bas 1 minute…</button></div></section>
+
+<section class="screen hidden" id="s2"><div class="card fade">
+<h2>Mujhe pata hai tum gussa ho…</h2><p class="typing" id="typing"></p>
+<button onclick="next(2)">Aage dekho 🥺</button></div></section>
+
+<section class="screen hidden" id="s3"><div class="card fade">
+<h2>No excuses. Just sorry. 💌</h2>
+<p>Mujhse jo bhi galti hui, uske liye genuinely sorry. Main apni galti ko justify nahi karunga aur na hi tumhare gusse ko galat bolunga. Bas itna chahta hoon ki jab tum comfortable ho, mujhe ek chance dena ki main apne actions se dikha sakun ki mujhe sach mein regret hai.</p>
+<button onclick="next(3)">Ek special application… 📄</button></div></section>
+
+<section class="screen hidden" id="s4"><div class="card fade">
+<h2>📄 Sorry Application 🥺❤️</h2>
+<div class="application">
+<p><b>To,</b><br>Meri sabse special Rasmalai ❤️</p>
+<p style="margin-top:15px"><b>Subject: Ek dil se maafi ki application</b></p>
+<p style="margin-top:15px">Dear Rasmalai,<br><br>
+Main, tumhara thoda sa pagal insaan, officially ye application submit kar raha hoon ki <b>mujhse jo bhi galti hui uske liye I am genuinely sorry. 🥺</b>
+Mera intention kabhi bhi tumhe hurt karna nahi tha, lekin agar meri kisi baat ya action se tum hurt hui ho, toh main uske liye dil se maafi maangta hoon.</p>
+<p style="margin-top:15px">Main tumse ye expect nahi karta ki tum turant gussa chhod do. <b>Tumhe jitna time chahiye, le sakti ho.</b> Bas jab tum ready ho, ek baar mujhse baat kar lena. ❤️</p>
+<p style="margin-top:15px"><b>My humble requests:</b></p>
+<p>• Please mujhe maaf kar dena. 🥺<br>• Please apni cute si smile wapas le aana. ❤️<br>• Aur agar possible ho, toh mujhe ek chance dena ki main apni galti actions se improve kar sakun.</p>
+<p style="margin-top:15px"><b>Thanking you,</b><br>Tumhara guilty applicant 🥺<br><b>Daksh ❤️</b></p>
+<p style="margin-top:15px"><i>P.S. — Application reject mat karna, applicant already bahut nervous hai. 😭❤️</i></p>
+</div>
+<button onclick="next(4)">Ab 60 reasons dekho ❤️</button></div></section>
+
+<section class="screen hidden" id="s5"><div class="card fade">
+<h2>60 little reasons… 🫶</h2><p>Inmein se har ek reason ke peeche ek hi feeling hai: <b>I care about you.</b></p>
+<div class="reasons" id="reasons"></div><button onclick="next(5)">Last part 💌</button></div></section>
+
+<section class="screen hidden" id="s6"><div class="card fade">
+<h2>Ek chhota sa letter… 💌</h2>
+<div class="envelope" onclick="this.classList.toggle('open')"><div class="letter"><b>For Rasmalai ❤️</b><br><br>Gussa jitna karna hai kar lena, bas jab dil kare tab mujhse baat kar lena. Main perfect nahi hoon, par tumhe hurt karna kabhi mera intention nahi tha. Sorry. ❤️</div></div>
+<small>Envelope par tap karo ✨</small><button onclick="next(6)">One last thing…</button></div></section>
+
+<section class="screen hidden" id="s7"><div class="card fade">
+<div class="heart">🥺❤️</div><h2>Will you forgive me?</h2>
+<p>Abhi answer dena zaroori nahi hai.<br>Bas jab tumhara gussa thoda kam ho jaaye,<br>ek baar mujhe message kar dena.</p>
+<p style="margin-top:22px;font-size:1.08rem"><b>“Tumse door rehna shayad possible hai,<br>par tumhare bina khush rehna mere liye bahut mushkil hai. 🥺❤️”</b></p>
+<button onclick="forgive()">Ek baar smile kar do? 🥹</button><p id="final" style="margin-top:20px"></p></div></section>
+
+<script>
+const messages=["Mujhe pata hai tum gussa ho… aur honestly, tumhara gussa samajhne ki koshish kar raha hoon.","Main tumhe force nahi karna chahta ki tum turant normal ho jao.","Bas itna kehna tha—I'm genuinely sorry. ❤️","Jab tum ready ho, tab baat kar lena. Main sununga."];
+const reasons=["Because your smile can change my whole mood.","Because tumhari baatein genuinely matter karti hain.","Because you make ordinary moments feel special.","Because tumhare saath hasi automatically aa jaati hai.","Because I care about how your day went.","Because tumhari chhoti chhoti baatein bhi yaad reh jaati hain.","Because you are important to me.","Because I love our random conversations.","Because tumhari happiness matter karti hai.","Because you can make me smile without trying.","Because I never want you to feel unheard.","Because your presence feels comforting.","Because tumhare saath time ka pata hi nahi chalta.","Because I value what we have.","Because your opinions matter to me.","Because you bring a different kind of happiness.","Because I remember the little things.","Because tumhari cute si narazgi bhi special lagti hai.","Because I want to understand you better.","Because you deserve honesty.","Because you deserve respect.","Because I care about your feelings.","Because your messages can instantly brighten my day.","Because our memories mean a lot to me.","Because I don't take you for granted.","Because you make conversations interesting.","Because tumhare saath silence bhi awkward nahi lagta.","Because you have a special place in my heart.","Because I appreciate your effort.","Because I want to grow and become better.","Because your trust matters to me.","Because I don't want ego between us.","Because saying sorry is better than losing a beautiful bond.","Because I want to fix my mistakes, not defend them.","Because your feelings are valid.","Because you deserve patience.","Because you deserve consistency.","Because you deserve someone who listens.","Because I want to be someone you can trust.","Because you make me want to improve.","Because I value every little memory.","Because I miss our normal talks.","Because your happiness makes me happy.","Because I care even when I don't always show it perfectly.","Because you are irreplaceable to me.","Because I don't want one mistake to define everything.","Because I believe honest conversations can fix things.","Because I want to hear your side too.","Because I want to learn from this.","Because I want fewer misunderstandings between us.","Because I don't want to hurt you.","Because I want to make you feel appreciated.","Because I want to protect our good memories.","Because I genuinely enjoy having you in my life.","Because your little habits make you you.","Because I respect the bond we have.","Because I still choose understanding over ego.","Because I want to earn your smile again.","Because, simply, you matter to me."];
+function next(n){document.getElementById("s"+n).classList.add("hidden");document.getElementById("s"+(n+1)).classList.remove("hidden");if(n===1)typeText();}
+function typeText(){const e=document.getElementById("typing"),f=messages.join("\\n\\n");let i=0;function t(){if(i<f.length){e.innerHTML=f.slice(0,i+1).replace(/\\n/g,"<br>");i++;setTimeout(t,28)}}t();}
+document.getElementById("reasons").innerHTML=reasons.map((r,i)=>`<div class="reason"><b>${i+1}.</b> ${r}</div>`).join("");
+function forgive(){document.getElementById("final").innerHTML="Bas itna hi tha… ❤️<br><br>Take your time. No pressure. 🫶";}
+</script>
+</body>
+</html>
